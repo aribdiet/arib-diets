@@ -4,7 +4,8 @@
 window.UI = {
   fr: {
     dir: 'ltr', name: 'Français',
-    nav: { home: 'Accueil', articles: 'Articles', dossiers: 'Dossiers', outils: 'Outils', 'a-propos': 'À propos', contact: 'Rendez-vous' },
+    foodsTitle: 'Composition des aliments', foodsIntro: 'Énergie, protéines, sucres, acides gras, minéraux et vitamines de 3 484 aliments, d’après la table officielle Ciqual 2025 de l’Anses, avec un recalcul selon votre portion.', foodsCta: 'Chercher un aliment',
+    nav: { home: 'Accueil', articles: 'Articles', dossiers: 'Dossiers', outils: 'Outils', aliments: 'Aliments', 'a-propos': 'À propos', contact: 'Rendez-vous' },
     heroTitle: 'Une nutrition fondée sur la science, avec les saveurs de chez nous.',
     heroText: 'Articles, dossiers et outils pratiques rédigés par un professionnel de la diététique. Chaque conseil s’appuie sur des références de moins de cinq ans.',
     heroCta: 'Lire les articles', heroCta2: 'Prendre rendez-vous',
@@ -34,7 +35,8 @@ window.UI = {
   },
   ar: {
     dir: 'rtl', name: 'العربية',
-    nav: { home: 'الرئيسية', articles: 'المقالات', dossiers: 'الملفات', outils: 'الأدوات', 'a-propos': 'من نحن', contact: 'حجز موعد' },
+    foodsTitle: 'تركيبة الأغذية', foodsIntro: 'الطاقة والبروتينات والسكريات والأحماض الدهنية والمعادن والفيتامينات لـ 3484 غذاءً، حسب الجدول الرسمي Ciqual 2025 للوكالة الفرنسية Anses، مع إعادة الحساب حسب حصتك.', foodsCta: 'ابحث عن غذاء',
+    nav: { home: 'الرئيسية', articles: 'المقالات', dossiers: 'الملفات', outils: 'الأدوات', aliments: 'الأغذية', 'a-propos': 'من نحن', contact: 'حجز موعد' },
     heroTitle: 'تغذية مبنية على العلم، بنكهة مطبخنا.',
     heroText: 'مقالات وملفات وأدوات عملية يكتبها مختص في التغذية. كل نصيحة تستند إلى مراجع لا يتجاوز عمرها خمس سنوات.',
     heroCta: 'اقرأ المقالات', heroCta2: 'احجز موعدًا',
@@ -64,7 +66,8 @@ window.UI = {
   },
   en: {
     dir: 'ltr', name: 'English',
-    nav: { home: 'Home', articles: 'Articles', dossiers: 'Topics', outils: 'Tools', 'a-propos': 'About', contact: 'Appointments' },
+    foodsTitle: 'Food composition', foodsIntro: 'Energy, protein, sugars, fatty acids, minerals and vitamins for 3,484 foods, from the official Anses Ciqual 2025 table, recalculated for your portion.', foodsCta: 'Search a food',
+    nav: { home: 'Home', articles: 'Articles', dossiers: 'Topics', outils: 'Tools', aliments: 'Foods', 'a-propos': 'About', contact: 'Appointments' },
     heroTitle: 'Science-based nutrition, with the flavours of home.',
     heroText: 'Articles, topic guides and practical tools written by a nutrition professional. Every recommendation is backed by references less than five years old.',
     heroCta: 'Read the articles', heroCta2: 'Book an appointment',

@@ -9,7 +9,7 @@ const L = o => esc(o[lang] ?? o.fr);
 const pub = () => ARTICLES.filter(a => a.status === 'publie');
 const dos = id => DOSSIERS.find(d => d.id === id);
 const fmtDate = d => new Date(d + 'T12:00:00').toLocaleDateString(lang === 'ar' ? 'ar-MA' : lang, { day: 'numeric', month: 'long', year: 'numeric' });
-const pages = ['home', 'articles', 'dossiers', 'outils', 'a-propos', 'contact'];
+const pages = ['home', 'articles', 'dossiers', 'outils', 'aliments', 'a-propos', 'contact'];
 
 const hero = `<img class="hlogo" src="logo-white.png" alt="ARIB DIETS">`;
 
@@ -29,7 +29,8 @@ const views = {
     <div class="grid">${pub().slice(0, 3).map(artCard).join('')}</div>${note()}</section>
   <section class="alt"><div class="wrap"><div class="shead"><div><h2>${esc(t.dossiersTitle)}</h2><p>${esc(t.dossiersIntro)}</p></div></div>
     <div class="grid">${DOSSIERS.slice(0, 6).map(dosCard).join('')}</div></div></section>
-  <section class="wrap"><div class="shead"><div><h2>${esc(t.toolsTitle)}</h2><p>${esc(t.toolsIntro)}</p></div></div>${tools()}</section>`; },
+  <section class="wrap"><div class="shead"><div><h2>${esc(t.toolsTitle)}</h2><p>${esc(t.toolsIntro)}</p></div></div>${tools()}</section>
+  <section class="alt"><div class="wrap shead"><div><h2>${esc(t.foodsTitle)}</h2><p>${esc(t.foodsIntro)}</p></div><a class="btn a" href="#aliments">${esc(t.foodsCta)}</a></div></section>`; },
   articles: () => `<section class="wrap"><h1>${esc(T().nav.articles)}</h1><div class="grid">${pub().map(artCard).join('')}</div>${note()}</section>`,
   dossiers: () => `<section class="wrap"><h1>${esc(T().dossiersTitle)}</h1><p class="meta">${esc(T().dossiersIntro)}</p><div class="grid">${DOSSIERS.map(dosCard).join('')}</div></section>`,
   outils: () => `<section class="wrap"><h1>${esc(T().toolsTitle)}</h1><p>${esc(T().toolsIntro)}</p>${tools()}</section>`,
@@ -79,13 +80,16 @@ function render() {
   let html;
   if (h.startsWith('article-')) html = article(h.slice(8));
   else if (h.startsWith('dossier-')) html = dossier(h.slice(8));
+  else if (window.ALIMENTS && ALIMENTS.match(h)) html = ALIMENTS.view(h, lang);
   else if (h.startsWith('outil-')) html = (window.TOOLKIT && TOOLKIT.view(h.slice(6), lang, TOOLS.find(t => t.id === h.slice(6)))) || views.outils();
   else html = (views[h] || views.home)();
   $('#app').innerHTML = html;
-  const cur = h.startsWith('article-') ? 'articles' : h.startsWith('dossier-') ? 'dossiers' : h.startsWith('outil-') ? 'outils' : h;
+  const cur = h.startsWith('alim') ? 'aliments' : h.startsWith('article-') ? 'articles' : h.startsWith('dossier-') ? 'dossiers' : h.startsWith('outil-') ? 'outils' : h;
   document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.p === cur));
   $('#nav').classList.remove('open');
   if (window.TOOLKIT) TOOLKIT.bind(lang);
+  if (window.ALIMENTS) ALIMENTS.bind(lang);
+  if (!h.startsWith('aliment-')) document.title = 'ARIB DIETS';
   const form = $('#rdv');
   if (form) form.addEventListener('submit', e => { e.preventDefault(); const s = $('#sent'); s.className = 'ok'; s.textContent = T().sent; });
 }
