@@ -3,7 +3,7 @@
    Indicateurs calculés uniquement à partir de formules publiées (PRAL, densité énergétique, rapport oméga-6/oméga-3)
    et valeurs nutritionnelles de référence du règlement (UE) n° 1169/2011, annexe XIII. */
 window.ALIMENTS = (() => {
-const VER = '20261216f';
+const VER = '20261216g';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 /* Constituants, dans l'ordre des fichiers de données : [fr, en, ar, unité, VNR] */
@@ -93,6 +93,7 @@ const S = {
     foods: 'aliments', all: 'Tout', back: 'Composition des aliments', loading: 'Chargement des données…', error: 'Impossible de charger les données. Vérifiez votre connexion puis rechargez la page.',
     per100: 'Pour 100 g', perPortion: 'Pour la portion', portion: 'Portion (g)', nrv: '% VNR', nrvLong: '% des valeurs nutritionnelles de référence d’un adulte (règlement UE 1169/2011), pour la portion choisie.',
     kcal100: 'kcal / 100 g', energySplit: 'Répartition de l’énergie', other: 'Autres', fromP: 'Protéines', fromC: 'Glucides', fromF: 'Lipides', fromFib: 'Fibres', fromAlc: 'Alcool',
+    strong: 'Points forts pour cette portion', strongNone: 'Aucun constituant n’atteint 15 % des valeurs de référence pour cette portion.', strongNote: '≥ 15 % des VNR', items: 'constituants', jump: 'Aller à',
     sec: { main: 'Composition générale', carbs: 'Détail des glucides', fats: 'Lipides et acides gras', minerals: 'Minéraux et oligo-éléments', vitamins: 'Vitamines' },
     ind: 'Indicateurs calculés', ed: 'Densité énergétique', edUnit: 'kcal/g', edTxt: 'Énergie apportée par gramme d’aliment. Plus elle est basse, plus on peut manger un volume important pour peu de calories (légumes, fruits, soupes).',
     pral: 'Charge acide rénale potentielle (PRAL)', pralUnit: 'mEq/100 g', pralTxt: 'Positive : l’aliment tend à acidifier l’organisme (viandes, fromages, céréales). Négative : il tend à l’alcaliniser (fruits, légumes). Formule de Remer et Manz.',
@@ -109,6 +110,7 @@ const S = {
     foods: 'غذاء', all: 'الكل', back: 'تركيبة الأغذية', loading: 'جارٍ تحميل البيانات…', error: 'تعذر تحميل البيانات. تحقق من الاتصال ثم أعد تحميل الصفحة.',
     per100: 'لكل 100 غ', perPortion: 'للحصة', portion: 'الحصة (غ)', nrv: '% ق.م', nrvLong: 'النسبة المئوية من القيم المرجعية الغذائية للبالغ (اللائحة الأوروبية 1169/2011) للحصة المختارة.',
     kcal100: 'سعرة / 100 غ', energySplit: 'توزيع الطاقة', other: 'أخرى', fromP: 'البروتينات', fromC: 'الكربوهيدرات', fromF: 'الدهون', fromFib: 'الألياف', fromAlc: 'الكحول',
+    strong: 'نقاط القوة لهذه الحصة', strongNone: 'لا يبلغ أي مكوّن 15% من القيم المرجعية لهذه الحصة.', strongNote: '≥ 15% من ق.م', items: 'مكوّنات', jump: 'انتقل إلى',
     sec: { main: 'التركيبة العامة', carbs: 'تفاصيل الكربوهيدرات', fats: 'الدهون والأحماض الدهنية', minerals: 'المعادن والعناصر النادرة', vitamins: 'الفيتامينات' },
     ind: 'مؤشرات محسوبة', ed: 'الكثافة الطاقية', edUnit: 'سعرة/غ', edTxt: 'الطاقة التي يوفرها كل غرام من الغذاء. كلما كانت أقل، أمكن تناول كمية أكبر بسعرات قليلة (الخضر، الفواكه، الحساء).',
     pral: 'الحمل الحمضي الكلوي المحتمل (PRAL)', pralUnit: 'ملي مكافئ/100 غ', pralTxt: 'قيمة موجبة: يميل الغذاء إلى تحميض الجسم (اللحوم، الأجبان، الحبوب). قيمة سالبة: يميل إلى قلونته (الفواكه، الخضر). معادلة ريمر ومانز.',
@@ -125,6 +127,7 @@ const S = {
     foods: 'foods', all: 'All', back: 'Food composition', loading: 'Loading data…', error: 'Could not load the data. Check your connection and reload the page.',
     per100: 'Per 100 g', perPortion: 'Per portion', portion: 'Portion (g)', nrv: '% NRV', nrvLong: '% of adult nutrient reference values (EU Regulation 1169/2011), for the chosen portion.',
     kcal100: 'kcal / 100 g', energySplit: 'Energy breakdown', other: 'Other', fromP: 'Protein', fromC: 'Carbohydrate', fromF: 'Fat', fromFib: 'Fibre', fromAlc: 'Alcohol',
+    strong: 'Highlights for this portion', strongNone: 'No component reaches 15% of reference values for this portion.', strongNote: '≥ 15% NRV', items: 'components', jump: 'Go to',
     sec: { main: 'General composition', carbs: 'Carbohydrate details', fats: 'Fat and fatty acids', minerals: 'Minerals and trace elements', vitamins: 'Vitamins' },
     ind: 'Calculated indicators', ed: 'Energy density', edUnit: 'kcal/g', edTxt: 'Energy provided per gram of food. The lower it is, the larger the volume you can eat for few calories (vegetables, fruit, soups).',
     pral: 'Potential renal acid load (PRAL)', pralUnit: 'mEq/100 g', pralTxt: 'Positive: the food tends to acidify the body (meat, cheese, grains). Negative: it tends to alkalise it (fruit, vegetables). Remer and Manz formula.',
@@ -214,11 +217,18 @@ function food(f, v, g, t, lang) {
   const ratio = n6 != null && n3 > 0 && n6 + n3 >= 0.1 ? n6 / n3 : null;
   const tile = (label, i) => `<div class="altile"><span>${esc(label)}</span><b>${show(val(i), k, lang, t)}</b><em>${esc(unit(C[i][3], lang))}</em></div>`;
   const others = lang === 'ar' ? [f[1], f[2]] : lang === 'en' ? [f[1], f[3]] : [f[2], f[3]];
+  const FAM = { main: ['#1d3456', '⚖'], carbs: ['#c98a1b', '◔'], fats: ['#d64933', '◉'], minerals: ['#2f7f8a', '◆'], vitamins: ['#4f9a6b', '✦'] };
+  const lbl = c => c[lang === 'en' ? 1 : lang === 'ar' ? 2 : 0];
   const table = ([key, ids]) => { const rows = ids.filter(i => val(i) != null); if (!rows.length) return '';
-    return `<h2>${esc(t.sec[key])}</h2><div class="altable"><table><thead><tr><th></th><th>${esc(t.per100)}</th><th>${esc(t.perPortion)} (${fmt(g, lang)} ${esc(unit('g', lang))})</th><th title="${esc(t.nrvLong)}">${esc(t.nrv)}</th></tr></thead><tbody>
-    ${rows.map(i => { const c = C[i], x = num(val(i)), nr = c[4] && x != null ? Math.round(x * k / c[4] * 100) : null;
-      return `<tr><td>${esc(c[lang === 'en' ? 1 : lang === 'ar' ? 2 : 0])} <small>(${esc(unit(c[3], lang))})</small></td><td>${show(val(i), 1, lang, t)}</td><td><b>${show(val(i), k, lang, t)}</b></td><td>${nr != null ? `<span class="nrv"><i style="width:${Math.min(nr, 100)}%"></i></span>${nr.toLocaleString(loc(lang))} %` : ''}</td></tr>`; }).join('')}
-    </tbody></table></div>`; };
+    const nrvOf = i => { const c = C[i], x = num(val(i)); return c[4] && x != null ? Math.round(x * k / c[4] * 100) : null; };
+    const strong = key === 'main' ? [] : rows.filter(i => nrvOf(i) >= 15 && i !== 37 && i !== 19 && i !== 6).sort((a, b) => nrvOf(b) - nrvOf(a));
+    const [col, ic] = FAM[key];
+    return `<article class="alcard" id="fam-${key}" style="--fc:${col}"><header><span aria-hidden="true">${ic}</span><div><h2>${esc(t.sec[key])}</h2><small>${rows.length} ${esc(t.items)}</small></div></header>
+    ${key === 'main' ? '' : `<div class="alstrong"><b>${esc(t.strong)}</b> <small>(${esc(t.strongNote)})</small>${strong.length ? `<div class="chips">${strong.map(i => `<span class="chip on">${esc(lbl(C[i]))} · ${nrvOf(i).toLocaleString(loc(lang))} %</span>`).join('')}</div>` : `<p class="small mut">${esc(t.strongNone)}</p>`}</div>`}
+    <div class="altable"><table><thead><tr><th></th><th>${esc(t.per100)}</th><th>${esc(t.perPortion)} (${fmt(g, lang)} ${esc(unit('g', lang))})</th><th title="${esc(t.nrvLong)}">${esc(t.nrv)}</th></tr></thead><tbody>
+    ${rows.map(i => { const c = C[i], nr = nrvOf(i);
+      return `<tr><td>${esc(lbl(c))} <small>(${esc(unit(c[3], lang))})</small></td><td>${show(val(i), 1, lang, t)}</td><td><b>${show(val(i), k, lang, t)}</b></td><td>${nr != null ? `<span class="nrv"><i style="width:${Math.min(nr, 100)}%"></i></span>${nr.toLocaleString(loc(lang))} %` : ''}</td></tr>`; }).join('')}
+    </tbody></table></div></article>`; };
   const ind = (title, value, u, txt, extra = '') => `<div class="alind"><h3>${esc(title)}</h3><p class="rbig"><b>${value == null ? '' : esc(value)}</b> ${value == null ? `<span class="mut">${esc(t.na)}</span>` : esc(u)}</p><p>${esc(txt)}</p>${extra}</div>`;
   return `<section class="wrap alfood"><a class="back" href="#aliments-g-${esc(f[4])}">${arrow(lang)} ${esc(cap(gname(f[4], lang)))}</a>
     <p class="meta"><a href="#aliments">${esc(t.title)}</a> / <a href="#aliments-g-${esc(f[4].slice(0, 2))}">${esc(cap(gname(f[4].slice(0, 2), lang)))}</a></p>
@@ -235,7 +245,8 @@ function food(f, v, g, t, lang) {
       ${ind(t.pral, pral != null ? (pral > 0 ? '+' : '') + fmt(pral, lang) : null, t.pralUnit, t.pralTxt, `<p class="small mut">${esc(t.pralF)}</p>`)}
       ${ind(t.ratio, ratio != null ? fmt(ratio, lang) : null, '', t.ratioTxt)}
     </div>
-    ${SECTIONS.map(table).join('')}
+    <nav class="chips alfam" aria-label="${esc(t.jump)}">${SECTIONS.filter(([, ids]) => ids.some(i => val(i) != null)).map(([key]) => `<a class="chip" href="#" data-fam="${key}">${esc(t.sec[key])}</a>`).join('')}</nav>
+    <div class="alcards">${SECTIONS.map(table).join('')}</div>
     <p class="note">${esc(t.legend)} ${esc(t.nrvLong)}</p>
     <p class="note">${esc(t.disclaimer)} <a href="#contact">${esc(t.rdv)}</a></p>
     <div class="refs"><h3>${esc(t.refs)}</h3><ol>${REFS.map(r => Array.isArray(r) ? `<li>${esc(r[0])} <em>(${esc(t.orig)})</em></li>` : `<li>${esc(r)}</li>`).join('')}</ol>
@@ -266,6 +277,7 @@ async function bind(lang) {
     const draw = () => { box.innerHTML = food(f, v, portion, t, lang); document.title = nm(f, lang) + ' · ARIB DIETS';
       const inp = document.getElementById('al-g');
       inp.addEventListener('change', () => { const x = parseFloat(String(inp.value).replace(',', '.')); if (x > 0 && x <= 2000) { portion = Math.round(x); draw(); document.getElementById('al-g').focus(); } });
+      box.querySelectorAll('[data-fam]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); document.getElementById('fam-' + a.dataset.fam).scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
       box.querySelectorAll('[data-g]').forEach(b => b.addEventListener('click', () => { portion = +b.dataset.g; draw(); })); };
     draw();
   }

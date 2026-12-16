@@ -158,3 +158,13 @@ table{width:100%;border-collapse:collapse}td,th{padding:12px 10px;border-bottom:
 .nrv{display:inline-block;width:46px;height:7px;background:var(--line);border-radius:9px;margin-inline-end:8px;vertical-align:middle;overflow:hidden}.nrv i{display:block;height:100%;background:var(--acc)}
 #al-res{padding-top:26px}#al-res:empty{padding:0}
 @media(max-width:600px){.altable table{font-size:14px}.altable td,.altable th{padding:10px 5px}.nrv{display:none}.altable td:first-child{white-space:normal}}
+.alfam{margin-top:34px}
+.alcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:20px;margin-top:14px;align-items:start}
+.alcard{border:1.5px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg);scroll-margin-top:90px}
+.alcard header{display:flex;align-items:center;gap:14px;background:var(--fc);color:#fff;padding:16px 20px}
+.alcard header span{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);font-size:22px;flex:none}
+.alcard header h2{margin:0;font-size:21px;color:#fff}.alcard header small{color:rgba(255,255,255,.85)}
+.alcard .altable{padding:4px 14px 10px}.alcard .nrv i{background:var(--fc)}
+.alstrong{padding:14px 20px 4px;border-bottom:1px solid var(--line)}.alstrong small{color:var(--mut)}
+.alstrong .chip.on{background:var(--fc);border-color:var(--fc);cursor:default;font-size:13.5px}
+.alfood .alcard h2{margin-top:0}
