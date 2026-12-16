@@ -18,7 +18,7 @@ window.UI = {
     cv: [
       ['Formation', ['Master international en nutrition et diététique, spécialité nutrition clinique : Universidad Europea del Atlántico / FUNIBER, 2024–2026. Projet final : guide nutritionnel adapté à la population marocaine (9,25/10).', 'Diplôme d’État de diététicien, santé publique : IFCS, 2003–2006.']],
       ['Expérience', ['Diététicien-nutritionniste, CHU Fès : depuis 2009.']],
-      ['Bénévolat', ['Responsable de l’éducation nutritionnelle collective, Association ISAAD de néphrologie : depuis 2011.']],
+      ['Bénévolat', ['Responsable de l’éducation nutritionnelle collective, Association ISAAD de néphrologie : 2011.']],
       ['Certifications', ['Nutrition and Lifestyle in Pregnancy : Ludwig-Maximilians-Universität München (Coursera), 2026.', 'Formation au régime pauvre en FODMAP : Monash University.', 'Ketogenic Diet: Keto Nutrition Health Coach Certification (Udemy).']]
     ],
     verify: 'Voir le certificat',
@@ -48,7 +48,7 @@ window.UI = {
     cv: [
       ['التكوين', ['ماستر دولي في التغذية وعلم الحمية، تخصص التغذية السريرية: الجامعة الأوروبية الأطلسية / FUNIBER، 2024–2026. المشروع النهائي: دليل غذائي ملائم للسكان المغاربة (9,25/10).', 'دبلوم الدولة في علم الحمية، الصحة العامة: IFCS، 2003–2006.']],
       ['الخبرة المهنية', ['أخصائي حمية وتغذية، المركز الاستشفائي الجامعي بفاس: منذ 2009.']],
-      ['العمل التطوعي', ['مسؤول التثقيف الغذائي الجماعي، جمعية إسعاد لأمراض الكلى: منذ 2011.']],
+      ['العمل التطوعي', ['مسؤول التثقيف الغذائي الجماعي، جمعية إسعاد لأمراض الكلى: 2011.']],
       ['الشهادات', ['Nutrition and Lifestyle in Pregnancy: جامعة لودفيغ ماكسيميليان بميونخ (Coursera)، 2026.', 'تكوين في الحمية منخفضة FODMAP: جامعة موناش.', 'Ketogenic Diet: Keto Nutrition Health Coach Certification (Udemy).']]
     ],
     verify: 'عرض الشهادة',
@@ -78,7 +78,7 @@ window.UI = {
     cv: [
       ['Education', ['International Master in Nutrition and Dietetics, clinical nutrition specialty: Universidad Europea del Atlántico / FUNIBER, 2024–2026. Final project: a nutrition guide adapted to the Moroccan population (9.25/10).', 'State Diploma in Dietetics, public health: IFCS, 2003–2006.']],
       ['Experience', ['Dietitian-nutritionist, Fez University Hospital (CHU Fès): since 2009.']],
-      ['Volunteering', ['Head of group nutrition education, ISAAD Nephrology Association: since 2011.']],
+      ['Volunteering', ['Head of group nutrition education, ISAAD Nephrology Association: 2011.']],
       ['Certifications', ['Nutrition and Lifestyle in Pregnancy: Ludwig-Maximilians-Universität München (Coursera), 2026.', 'Low FODMAP diet training: Monash University.', 'Ketogenic Diet: Keto Nutrition Health Coach Certification (Udemy).']]
     ],
     verify: 'View certificate',
