@@ -45,7 +45,7 @@ const views = {
     <label>${esc(f.reason)}<select id="f-reason">${f.reasons.map(r => `<option>${esc(r)}</option>`).join('')}</select></label>
     <label>${esc(f.msg)}<textarea id="f-msg" rows="4"></textarea></label>
     <button class="btn a" type="submit">${esc(f.send)}</button><div id="sent"></div></form></div>
-    <div><div class="box"><h2>${esc(t.coords)}</h2><p><a href="tel:+212665202455">${esc(t.phone)}</a></p><p>${esc(t.address)}</p><p>${esc(t.hours)}</p></div></div></section>`; },
+    <div><div class="box"><h2>${esc(t.coords)}</h2><p><a href="tel:+212665202455">${esc(t.phone)}</a></p><p><a href="tel:+212535971500">${esc(t.phone2)}</a></p><p>${esc(t.address)}</p><p>${esc(t.hours)}</p></div></div></section>`; },
   relecture: () => { const t = T(); return `<section class="wrap"><h1>${esc(t.review)}</h1><p>${esc(t.reviewIntro)}</p>
     <table class="stack"><thead><tr><th>${esc(t.nav.articles)}</th><th>${esc(t.nav.dossiers)}</th><th>Statut</th></tr></thead><tbody>
     ${ARTICLES.map(a => `<tr><td><a href="#article-${esc(a.id)}">${L(a.title)}</a></td><td>${L(dos(a.dossier).title)}</td><td><span class="tag ${a.status === 'publie' ? '' : a.status === 'a-valider' ? 'v' : 's'}">${esc(t.status[a.status])}</span></td></tr>`).join('')}

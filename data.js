@@ -14,7 +14,7 @@ window.UI = {
     read: 'Lire', minutes: 'min de lecture', refs: 'Références', keyPoints: 'À retenir', back: 'Retour aux articles', inDossier: 'Articles du dossier', noArticle: 'Aucun article publié pour l’instant dans ce dossier.',
     sample: 'Contenu d’exemple pour la mise en page, à valider ou remplacer.',
     aboutTitle: 'À propos', aboutText: 'ARIB DIETS accompagne chacun vers une alimentation équilibrée, adaptée à sa culture et à sa santé, en s’appuyant sur les données scientifiques les plus récentes.',
-    aboutFields: [['Lieu de consultation', '9 K, lotissement Riyad Yassamine, route d’Aïn Chkef, Fès']],
+    aboutFields: [['Lieu de consultation', 'Clinique Internationale Al Badie, 355, lotissement Jardins El Badie, route d’Aïn Chkef, Fès 30000']],
     cv: [
       ['Formation', ['Master international en nutrition et diététique, spécialité nutrition clinique : Universidad Europea del Atlántico / FUNIBER, 2024–2026. Projet final : guide nutritionnel adapté à la population marocaine (9,25/10).', 'Diplôme d’État de diététicien, santé publique : IFCS, 2003–2006.']],
       ['Expérience', ['Diététicien-nutritionniste, Régimes ARIB, CHU Fès : 2015–2021, diétothérapie.']],
@@ -27,7 +27,7 @@ window.UI = {
     contactTitle: 'Prendre rendez-vous', contactIntro: 'Laissez vos coordonnées et nous vous recontacterons pour fixer une consultation.',
     f: { name: 'Nom complet', phone: 'Téléphone', email: 'E-mail', reason: 'Motif de consultation', reasons: ['Perte de poids', 'Diabète', 'Grossesse et allaitement', 'Sport', 'Autre'], msg: 'Message', send: 'Envoyer la demande' },
     sent: 'Merci. La prise de rendez-vous en ligne sera activée à l’étape 4 ; votre demande n’a pas été envoyée dans cet aperçu.',
-    coords: 'Coordonnées', phone: 'Téléphone : 06 65 20 24 55', address: 'Adresse : 9 K, lotissement Riyad Yassamine, route d’Aïn Chkef, Fès', hours: 'Horaires : du lundi au vendredi à partir de 17h00, le samedi à partir de 10h00',
+    coords: 'Coordonnées', phone: 'Rendez-vous : 06 65 20 24 55', phone2: 'Standard de la clinique : 05 35 97 15 00', address: 'Adresse : Clinique Internationale Al Badie, 355, lotissement Jardins El Badie, route d’Aïn Chkef, Fès 30000', hours: 'Horaires : du lundi au vendredi à partir de 17h00, le samedi à partir de 10h00',
     review: 'Espace de relecture', reviewIntro: 'Visible uniquement par vous. Les articles « brouillon » et « à valider » ne sont pas publiés.',
     status: { brouillon: 'Brouillon', 'a-valider': 'À valider', publie: 'Publié' },
     footer: 'Les informations de ce site sont générales et ne remplacent pas l’avis d’un professionnel de santé.', preview: 'Aperçu de développement'
@@ -44,7 +44,7 @@ window.UI = {
     read: 'اقرأ', minutes: 'دقائق قراءة', refs: 'المراجع', keyPoints: 'خلاصة', back: 'العودة إلى المقالات', inDossier: 'مقالات الملف', noArticle: 'لا توجد مقالات منشورة في هذا الملف حاليًا.',
     sample: 'محتوى تجريبي لعرض التصميم، يجب اعتماده أو استبداله.',
     aboutTitle: 'من نحن', aboutText: 'ترافق ARIB DIETS كل شخص نحو تغذية متوازنة تناسب ثقافته وصحته، بالاعتماد على أحدث المعطيات العلمية.',
-    aboutFields: [['مكان الاستشارة', '9 K، تجزئة رياض الياسمين، طريق عين الشقف، فاس']],
+    aboutFields: [['مكان الاستشارة', 'المصحة الدولية البديع، 355، تجزئة حدائق البديع، طريق عين الشقف، فاس 30000']],
     cv: [
       ['التكوين', ['ماستر دولي في التغذية وعلم الحمية، تخصص التغذية السريرية: الجامعة الأوروبية الأطلسية / FUNIBER، 2024–2026. المشروع النهائي: دليل غذائي ملائم للسكان المغاربة (9,25/10).', 'دبلوم الدولة في علم الحمية، الصحة العامة: IFCS، 2003–2006.']],
       ['الخبرة المهنية', ['أخصائي حمية وتغذية، Régimes ARIB، المركز الاستشفائي الجامعي بفاس: 2015–2021، العلاج بالحمية.']],
@@ -57,7 +57,7 @@ window.UI = {
     contactTitle: 'حجز موعد', contactIntro: 'اترك معلوماتك وسنتصل بك لتحديد موعد الاستشارة.',
     f: { name: 'الاسم الكامل', phone: 'الهاتف', email: 'البريد الإلكتروني', reason: 'سبب الاستشارة', reasons: ['إنقاص الوزن', 'السكري', 'الحمل والرضاعة', 'الرياضة', 'أخرى'], msg: 'رسالة', send: 'إرسال الطلب' },
     sent: 'شكرًا. سيتم تفعيل الحجز عبر الإنترنت في المرحلة 4؛ لم يُرسل طلبك في هذه المعاينة.',
-    coords: 'معلومات الاتصال', phone: 'الهاتف: ‎06 65 20 24 55', address: 'العنوان: 9 K، تجزئة رياض الياسمين، طريق عين الشقف، فاس', hours: 'أوقات العمل: من الاثنين إلى الجمعة ابتداءً من الساعة 17:00، والسبت ابتداءً من الساعة 10:00',
+    coords: 'معلومات الاتصال', phone: 'المواعيد: ‎06 65 20 24 55', phone2: 'الهاتف الرئيسي للمصحة: ‎05 35 97 15 00', address: 'العنوان: المصحة الدولية البديع، 355، تجزئة حدائق البديع، طريق عين الشقف، فاس 30000', hours: 'أوقات العمل: من الاثنين إلى الجمعة ابتداءً من الساعة 17:00، والسبت ابتداءً من الساعة 10:00',
     review: 'فضاء المراجعة', reviewIntro: 'مرئي لك فقط. المقالات «مسودة» و«للاعتماد» غير منشورة.',
     status: { brouillon: 'مسودة', 'a-valider': 'للاعتماد', publie: 'منشور' },
     footer: 'المعلومات الواردة في هذا الموقع عامة ولا تغني عن رأي مختص في الصحة.', preview: 'نسخة تجريبية'
@@ -74,7 +74,7 @@ window.UI = {
     read: 'Read', minutes: 'min read', refs: 'References', keyPoints: 'Key points', back: 'Back to articles', inDossier: 'Articles in this guide', noArticle: 'No published articles in this guide yet.',
     sample: 'Sample content for layout, to be approved or replaced.',
     aboutTitle: 'About', aboutText: 'ARIB DIETS helps everyone towards a balanced diet that fits their culture and health, guided by the latest scientific evidence.',
-    aboutFields: [['Practice location', '9 K, Riyad Yassamine estate, Route d’Aïn Chkef, Fez']],
+    aboutFields: [['Practice location', 'Al Badie International Clinic, 355 Jardins El Badie estate, Route d’Aïn Chkef, Fez 30000']],
     cv: [
       ['Education', ['International Master in Nutrition and Dietetics, clinical nutrition specialty: Universidad Europea del Atlántico / FUNIBER, 2024–2026. Final project: a nutrition guide adapted to the Moroccan population (9.25/10).', 'State Diploma in Dietetics, public health: IFCS, 2003–2006.']],
       ['Experience', ['Dietitian-nutritionist, Régimes ARIB, Fez University Hospital (CHU Fès): 2015–2021, diet therapy.']],
@@ -87,7 +87,7 @@ window.UI = {
     contactTitle: 'Book an appointment', contactIntro: 'Leave your details and we will contact you to schedule a consultation.',
     f: { name: 'Full name', phone: 'Phone', email: 'Email', reason: 'Reason for visit', reasons: ['Weight loss', 'Diabetes', 'Pregnancy and breastfeeding', 'Sport', 'Other'], msg: 'Message', send: 'Send request' },
     sent: 'Thank you. Online booking will be switched on in step 4; your request was not sent from this preview.',
-    coords: 'Contact details', phone: 'Phone: +212 6 65 20 24 55', address: 'Address: 9 K, Riyad Yassamine estate, Route d’Aïn Chkef, Fez, Morocco', hours: 'Opening hours: Monday to Friday from 5:00 pm, Saturday from 10:00 am',
+    coords: 'Contact details', phone: 'Appointments: +212 6 65 20 24 55', phone2: 'Clinic switchboard: +212 5 35 97 15 00', address: 'Address: Al Badie International Clinic, 355 Jardins El Badie estate, Route d’Aïn Chkef, Fez 30000, Morocco', hours: 'Opening hours: Monday to Friday from 5:00 pm, Saturday from 10:00 am',
     review: 'Review area', reviewIntro: 'Visible to you only. Articles in "draft" or "to approve" are not published.',
     status: { brouillon: 'Draft', 'a-valider': 'To approve', publie: 'Published' },
     footer: 'The information on this site is general and does not replace the advice of a health professional.', preview: 'Development preview'
