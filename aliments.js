@@ -3,7 +3,7 @@
    Indicateurs calculés uniquement à partir de formules publiées (PRAL, densité énergétique, rapport oméga-6/oméga-3)
    et valeurs nutritionnelles de référence du règlement (UE) n° 1169/2011, annexe XIII. */
 window.ALIMENTS = (() => {
-const VER = '20261216a';
+const VER = '20261216e';
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 /* Constituants, dans l'ordre des fichiers de données : [fr, en, ar, unité, VNR] */

@@ -1,5 +1,5 @@
-:root{color-scheme:light dark;--navy:#1d3456;--deep:#12233d;--acc:#d64933;--bg:light-dark(#fff,#0e1a2c);--ink:light-dark(#17243a,#eef2f7);--mut:light-dark(#55627a,#a9b5c8);--card:light-dark(#f3f6fa,#16263e);--line:light-dark(#dbe2ec,#24385a);--head:light-dark(#fff,#0e1a2c)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--navy:#1d3456;--deep:#12233d;--acc:#d64933;--bg:light-dark(#fff,#0e1a2c);--ink:light-dark(#17243a,#eef2f7);--mut:light-dark(#55627a,#a9b5c8);--card:light-dark(#f3f6fa,#16263e);--line:light-dark(#dbe2ec,#24385a);--head:light-dark(#fff,#0e1a2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
 [lang=ar] body{font-size:17px}
@@ -18,8 +18,8 @@ h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-si
 .brand b{font-weight:800}
 .brand img{height:60px}
 .brand{color:light-dark(var(--navy),#fff)}
-:root[data-theme=dark] .brand img{filter:brightness(0) invert(1)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand img{filter:brightness(0) invert(1)}}
+
+
 #nav{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
 #nav a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px}
 #nav a:hover{background:var(--card)}
@@ -79,7 +79,7 @@ input[aria-invalid]{border-color:var(--acc)}
 .mut{color:var(--mut)}.err{color:var(--acc);font-weight:700}.nowrap{white-space:nowrap}.ind{margin:-4px 0 8px;padding-inline-start:22px;font-size:14.5px}
 .rbig{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:4px 0 12px}
 .rbig b{font-size:clamp(38px,6vw,54px);font-weight:800;line-height:1;color:var(--navy)}
-:root[data-theme=dark] .rbig b{color:#fff}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .rbig b{color:#fff}}
+
 .rbig span{font-weight:700;color:var(--mut)}
 .rbig em{flex-basis:100%;max-width:fit-content;font-style:normal;font-weight:800;font-size:16px;padding:4px 12px;border-radius:999px;background:#5b8bd0;color:#fff}
 .rbig.t1 em{background:#2e8b57}.rbig.t2 em{background:#b8860b}.rbig.t3 em{background:#d06a16}.rbig.t4 em,.rbig.t5 em{background:#c0392b}
