@@ -17,7 +17,7 @@ const artCard = a => { const d = dos(a.dossier); return `<a class="card" href="#
   <div class="band" style="background:${d.color}">${L(d.title)}</div>
   <div class="in"><h3>${L(a.title)}</h3><p>${L(a.summary)}</p><span class="meta">${fmtDate(a.date)} · ${a.minutes} ${esc(T().minutes)}</span></div></a>`; };
 const dosCard = d => `<a class="card dcard" href="#dossier-${esc(d.id)}"><div class="band" style="background:${d.color}">${L(d.title)}</div><div class="in"><p>${L(d.text)}</p><span class="meta">${pub().filter(a => a.dossier === d.id).length} ${esc(T().nav.articles.toLowerCase())}</span></div></a>`;
-const tools = () => `<div class="grid">${TOOLS.map(t => `<div class="tool"><span>${L(t.title)}</span><span class="tag s">${esc(T().soon)}</span></div>`).join('')}</div>`;
+const tools = () => `<div class="grid">${TOOLS.map(t => `<a class="tool" href="#outil-${esc(t.id)}"><span><b>${L(t.title)}</b>${t.desc ? `<small>${L(t.desc)}</small>` : ''}</span><span class="go" aria-hidden="true">${lang === 'ar' ? '←' : '→'}</span></a>`).join('')}</div>`;
 const note = () => `<p class="note">${esc(T().sample)}</p>`;
 
 const views = {
@@ -79,11 +79,13 @@ function render() {
   let html;
   if (h.startsWith('article-')) html = article(h.slice(8));
   else if (h.startsWith('dossier-')) html = dossier(h.slice(8));
+  else if (h.startsWith('outil-')) html = (window.TOOLKIT && TOOLKIT.view(h.slice(6), lang, TOOLS.find(t => t.id === h.slice(6)))) || views.outils();
   else html = (views[h] || views.home)();
   $('#app').innerHTML = html;
-  const cur = h.startsWith('article-') ? 'articles' : h.startsWith('dossier-') ? 'dossiers' : h;
+  const cur = h.startsWith('article-') ? 'articles' : h.startsWith('dossier-') ? 'dossiers' : h.startsWith('outil-') ? 'outils' : h;
   document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.p === cur));
   $('#nav').classList.remove('open');
+  if (window.TOOLKIT) TOOLKIT.bind(lang);
   const form = $('#rdv');
   if (form) form.addEventListener('submit', e => { e.preventDefault(); const s = $('#sent'); s.className = 'ok'; s.textContent = T().sent; });
 }

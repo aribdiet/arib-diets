@@ -10,7 +10,7 @@ window.UI = {
     heroCta: 'Lire les articles', heroCta2: 'Prendre rendez-vous',
     pillars: [['Références récentes', 'Sources de moins de 5 ans, citées au format Vancouver.'], ['Relu avant publication', 'Chaque article est validé par le diététicien avant d’être mis en ligne.'], ['Trois langues', 'Tout le contenu en arabe, en français et en anglais.']],
     latest: 'Derniers articles', allArticles: 'Tous les articles', dossiersTitle: 'Dossiers thématiques', dossiersIntro: 'Des collections d’articles pour approfondir un sujet.',
-    toolsTitle: 'Outils pour les patients', toolsIntro: 'Des calculateurs simples pour faire le point sur votre alimentation. Ils arrivent à la prochaine étape.', soon: 'Bientôt',
+    toolsTitle: 'Outils pour les patients', toolsIntro: 'Des calculateurs simples pour faire le point sur votre santé et votre alimentation. Chaque outil explique sa formule et cite ses sources.', soon: 'Bientôt',
     read: 'Lire', minutes: 'min de lecture', refs: 'Références', keyPoints: 'À retenir', back: 'Retour aux articles', inDossier: 'Articles du dossier', noArticle: 'Aucun article publié pour l’instant dans ce dossier.',
     sample: 'Contenu d’exemple pour la mise en page, à valider ou remplacer.',
     aboutTitle: 'À propos', aboutText: 'ARIB DIETS accompagne chacun vers une alimentation équilibrée, adaptée à sa culture et à sa santé, en s’appuyant sur les données scientifiques les plus récentes.',
@@ -40,7 +40,7 @@ window.UI = {
     heroCta: 'اقرأ المقالات', heroCta2: 'احجز موعدًا',
     pillars: [['مراجع حديثة', 'مصادر لا يتجاوز عمرها 5 سنوات، موثّقة بأسلوب فانكوفر.'], ['مراجعة قبل النشر', 'يُراجَع كل مقال ويُعتمد من طرف أخصائي التغذية قبل نشره.'], ['ثلاث لغات', 'كل المحتوى بالعربية والفرنسية والإنجليزية.']],
     latest: 'أحدث المقالات', allArticles: 'كل المقالات', dossiersTitle: 'ملفات موضوعية', dossiersIntro: 'مجموعات من المقالات للتعمق في موضوع معيّن.',
-    toolsTitle: 'أدوات للمرضى', toolsIntro: 'حاسبات بسيطة لتقييم نظامك الغذائي. ستتوفر في المرحلة القادمة.', soon: 'قريبًا',
+    toolsTitle: 'أدوات للمرضى', toolsIntro: 'حاسبات بسيطة لتقييم صحتك ونظامك الغذائي. كل أداة تشرح معادلتها وتذكر مصادرها.', soon: 'قريبًا',
     read: 'اقرأ', minutes: 'دقائق قراءة', refs: 'المراجع', keyPoints: 'خلاصة', back: 'العودة إلى المقالات', inDossier: 'مقالات الملف', noArticle: 'لا توجد مقالات منشورة في هذا الملف حاليًا.',
     sample: 'محتوى تجريبي لعرض التصميم، يجب اعتماده أو استبداله.',
     aboutTitle: 'من نحن', aboutText: 'ترافق ARIB DIETS كل شخص نحو تغذية متوازنة تناسب ثقافته وصحته، بالاعتماد على أحدث المعطيات العلمية.',
@@ -70,7 +70,7 @@ window.UI = {
     heroCta: 'Read the articles', heroCta2: 'Book an appointment',
     pillars: [['Recent references', 'Sources under 5 years old, cited in Vancouver style.'], ['Reviewed before release', 'Every article is approved by the dietitian before it goes online.'], ['Three languages', 'All content in Arabic, French and English.']],
     latest: 'Latest articles', allArticles: 'All articles', dossiersTitle: 'Topic guides', dossiersIntro: 'Collections of articles to explore one subject in depth.',
-    toolsTitle: 'Tools for patients', toolsIntro: 'Simple calculators to take stock of your diet. Coming in the next step.', soon: 'Soon',
+    toolsTitle: 'Tools for patients', toolsIntro: 'Simple calculators to take stock of your health and diet. Each tool explains its formula and cites its sources.', soon: 'Soon',
     read: 'Read', minutes: 'min read', refs: 'References', keyPoints: 'Key points', back: 'Back to articles', inDossier: 'Articles in this guide', noArticle: 'No published articles in this guide yet.',
     sample: 'Sample content for layout, to be approved or replaced.',
     aboutTitle: 'About', aboutText: 'ARIB DIETS helps everyone towards a balanced diet that fits their culture and health, guided by the latest scientific evidence.',
@@ -106,12 +106,16 @@ window.DOSSIERS = [
 ];
 
 window.TOOLS = [
-  { id: 'imc', title: { fr: 'Calculateur d’IMC', ar: 'حاسبة مؤشر كتلة الجسم', en: 'BMI calculator' } },
-  { id: 'calories', title: { fr: 'Besoins caloriques', ar: 'الاحتياجات من السعرات', en: 'Calorie needs' } },
-  { id: 'hydratation', title: { fr: 'Besoins en eau', ar: 'الاحتياج من الماء', en: 'Water needs' } },
-  { id: 'macros', title: { fr: 'Répartition des macronutriments', ar: 'توزيع المغذيات الكبرى', en: 'Macronutrient split' } },
-  { id: 'poids-forme', title: { fr: 'Poids de forme', ar: 'الوزن الصحي', en: 'Healthy weight' } },
-  { id: 'repas', title: { fr: 'Planificateur de repas', ar: 'مخطط الوجبات', en: 'Meal planner' } }
+  { id: 'imc', title: { fr: 'Calculateur d’IMC', ar: 'حاسبة مؤشر كتلة الجسم', en: 'BMI calculator' }, desc: { fr: 'Situez votre corpulence selon les repères de l’OMS.', ar: 'حدّد وضع وزنك حسب مرجعيات منظمة الصحة العالمية.', en: 'See where your weight stands on the WHO scale.' } },
+  { id: 'poids-forme', title: { fr: 'Poids de forme', ar: 'الوزن الصحي', en: 'Healthy weight' }, desc: { fr: 'La fourchette de poids santé pour votre taille.', ar: 'مجال الوزن الصحي المناسب لطولك.', en: 'The healthy weight range for your height.' } },
+  { id: 'tour-taille', title: { fr: 'Tour de taille / taille', ar: 'نسبة محيط الخصر إلى الطول', en: 'Waist-to-height ratio' }, desc: { fr: 'Évaluez la graisse abdominale, un repère du risque cardiométabolique.', ar: 'قيّم دهون البطن، وهي مؤشر على خطر أمراض القلب والأيض.', en: 'Check belly fat, a marker of cardiometabolic risk.' } },
+  { id: 'calories', title: { fr: 'Besoins caloriques', ar: 'الاحتياجات من السعرات', en: 'Calorie needs' }, desc: { fr: 'Estimez votre dépense énergétique quotidienne (Mifflin-St Jeor).', ar: 'قدّر إنفاقك اليومي من الطاقة (معادلة Mifflin-St Jeor).', en: 'Estimate your daily energy needs (Mifflin-St Jeor).' } },
+  { id: 'macros', title: { fr: 'Répartition des macronutriments', ar: 'توزيع المغذيات الكبرى', en: 'Macronutrient split' }, desc: { fr: 'Protéines, lipides et glucides en grammes selon vos calories.', ar: 'البروتينات والدهون والكربوهيدرات بالغرام حسب سعراتك.', en: 'Protein, fat and carbohydrate in grams for your calories.' } },
+  { id: 'hydratation', title: { fr: 'Besoins en eau', ar: 'الاحتياج من الماء', en: 'Water needs' }, desc: { fr: 'Combien boire chaque jour, selon votre situation et votre activité.', ar: 'كم تشرب يوميًا حسب وضعك ونشاطك.', en: 'How much to drink each day for your situation and activity.' } },
+  { id: 'repas', title: { fr: 'Planificateur de repas', ar: 'مخطط الوجبات', en: 'Meal planner' }, desc: { fr: 'Répartissez vos calories sur la journée, avec des idées de repas marocains.', ar: 'وزّع سعراتك على اليوم مع أفكار لوجبات مغربية.', en: 'Spread your calories over the day, with Moroccan meal ideas.' } },
+  { id: 'grossesse', title: { fr: 'Prise de poids pendant la grossesse', ar: 'زيادة الوزن أثناء الحمل', en: 'Pregnancy weight gain' }, desc: { fr: 'La prise de poids recommandée selon votre IMC avant la grossesse.', ar: 'الزيادة الموصى بها حسب مؤشر كتلة الجسم قبل الحمل.', en: 'Recommended gain based on your pre-pregnancy BMI.' } },
+  { id: 'rein', title: { fr: 'Fonction rénale (DFG)', ar: 'وظيفة الكلى (معدل الترشيح)', en: 'Kidney function (eGFR)' }, desc: { fr: 'Estimez votre DFG à partir de la créatinine (CKD-EPI 2021) et votre stade.', ar: 'قدّر معدل الترشيح الكبيبي انطلاقًا من الكرياتينين (CKD-EPI 2021) ومرحلتك.', en: 'Estimate your eGFR from creatinine (CKD-EPI 2021) and your stage.' } },
+  { id: 'sel', title: { fr: 'Sel et sodium', ar: 'الملح والصوديوم', en: 'Salt and sodium' }, desc: { fr: 'Convertissez le sodium d’une étiquette en sel et comparez à la limite de l’OMS.', ar: 'حوّل الصوديوم المكتوب على الملصق إلى ملح وقارنه بحد منظمة الصحة العالمية.', en: 'Convert label sodium to salt and compare with the WHO limit.' } }
 ];
 
 const WHO = 'Geneva: World Health Organization; 2023.';
