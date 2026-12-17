@@ -160,7 +160,7 @@ window.ARTICLES = [
     refs: ['World Health Organization. Saturated fatty acid and trans-fatty acid intake for adults and children: WHO guideline. ' + WHO, 'World Health Organization. Total fat intake for the prevention of unhealthy weight gain in adults and children: WHO guideline. ' + WHO]
   },
   {
-    id: 'ramadan-hydratation', status: 'a-valider', date: '2026-12-16', minutes: 3, dossier: 'cuisine',
+    id: 'ramadan-hydratation', status: 'a-valider', date: '2026-12-16', minutes: 3, dossier: 'cuisine', sub: 'cuisine/ramadan',
     title: { fr: 'Bien s’hydrater pendant le Ramadan', ar: 'الترطيب الجيد خلال رمضان', en: 'Staying hydrated during Ramadan' },
     summary: { fr: 'Brouillon en attente de vos références et de votre validation.', ar: 'مسودة في انتظار المراجع والاعتماد.', en: 'Draft awaiting your references and approval.' },
     body: { fr: ['Texte à rédiger.'], ar: ['نص قيد التحرير.'], en: ['Text to be written.'] },
