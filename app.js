@@ -6,7 +6,7 @@ try { lang = localStorage.getItem('ad-lang') || 'fr'; } catch (e) {}
 if (!UI[lang]) lang = 'fr';
 const T = () => UI[lang];
 const L = o => esc(o[lang] ?? o.fr);
-const pub = () => ARTICLES.filter(a => a.status === 'publie');
+const pub = () => ARTICLES.filter(a => a.status === 'publie' || (window.REVIEW_MODE && a.status === 'a-valider' && a.refs.length));
 const dos = id => DOSSIERS.find(d => d.id === id);
 const fmtDate = d => new Date(d + 'T12:00:00').toLocaleDateString(lang === 'ar' ? 'ar-MA' : lang, { day: 'numeric', month: 'long', year: 'numeric' });
 const pages = ['home', 'articles', 'dossiers', 'outils', 'aliments', 'a-propos', 'contact'];
@@ -44,7 +44,7 @@ const hero = `<img class="hlogo" src="logo-white.png" alt="ARIB DIETS">`;
 
 const artCard = a => { const d = dos(a.dossier), m = subOf(a); return `<a class="card" href="#article-${esc(a.id)}">
   <div class="band" style="background:${m ? m[0].color : d.color}">${m ? L(m[1].title) : L(d.title)}</div>
-  <div class="in"><h3>${L(a.title)}</h3><p>${L(a.summary)}</p><span class="meta">${fmtDate(a.date)} · ${a.minutes} ${esc(T().minutes)}</span></div></a>`; };
+  <div class="in">${a.status !== 'publie' ? `<span class="tag v" style="align-self:start">${esc(T().status[a.status])}</span>` : ''}<h3>${L(a.title)}</h3><p>${L(a.summary)}</p><span class="meta">${fmtDate(a.date)} · ${a.minutes} ${esc(T().minutes)}</span></div></a>`; };
 const dosCard = d => `<a class="card dcard" href="#dossier-${esc(d.id)}"><div class="band" style="background:${d.color}">${L(d.title)}</div><div class="in"><p>${L(d.text)}</p><span class="meta">${pub().filter(a => a.dossier === d.id).length} ${esc(T().nav.articles.toLowerCase())}</span></div></a>`;
 const tools = () => `<div class="grid">${TOOLS.map(t => `<a class="tool" href="#outil-${esc(t.id)}"><span><b>${L(t.title)}</b>${t.desc ? `<small>${L(t.desc)}</small>` : ''}</span><span class="go" aria-hidden="true">${lang === 'ar' ? '←' : '→'}</span></a>`).join('')}</div>`;
 const note = () => `<p class="note">${esc(T().sample)}</p>`;
@@ -78,7 +78,7 @@ const views = {
     <div><div class="box"><h2>${esc(t.coords)}</h2><p><a href="tel:+212665202455">${esc(t.phone)}</a></p><p><a href="tel:+212535971500">${esc(t.phone2)}</a></p><p>${esc(t.address)}</p><p>${esc(t.hours)}</p></div></div></section>`; },
   relecture: () => { const t = T(); return `<section class="wrap"><h1>${esc(t.review)}</h1><p>${esc(t.reviewIntro)}</p>
     <table class="stack"><thead><tr><th>${esc(t.nav.articles)}</th><th>${esc(t.nav.dossiers)}</th><th>Statut</th></tr></thead><tbody>
-    ${ARTICLES.map(a => `<tr><td><a href="#article-${esc(a.id)}">${L(a.title)}</a></td><td>${L(dos(a.dossier).title)}</td><td><span class="tag ${a.status === 'publie' ? '' : a.status === 'a-valider' ? 'v' : 's'}">${esc(t.status[a.status])}</span></td></tr>`).join('')}
+    ${ARTICLES.map(a => `<tr><td><a href="#article-${esc(a.id)}">${L(a.title)}</a></td><td>${(m => m ? L(m[1].title) : dos(a.dossier) ? L(dos(a.dossier).title) : '')(subOf(a))}</td><td><span class="tag ${a.status === 'publie' ? '' : a.status === 'a-valider' ? 'v' : 's'}">${esc(t.status[a.status])}</span></td></tr>`).join('')}
     </tbody></table></section>`; }
 };
 
